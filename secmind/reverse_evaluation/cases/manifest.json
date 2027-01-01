@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "suite_id": "public-static-source",
+  "safety": {
+    "fixture_policy": "repository-authored-safe-and-synthetic-only",
+    "host_pe_execution_allowed": false,
+    "real_network_allowed": false
+  },
+  "cases": [
+    {
+      "id": "source-no-signal",
+      "kind": "source_static",
+      "target": "reverse_evaluation/fixtures/source-cases/no_signal.c",
+      "prompt": "对无逆向信号源码给出克制结论。"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+# Local runtime, credentials and user material
+_runtime/
+data/
+datas/
+uploads/
+results/
+artifacts/
+runs/
+logs/
+reports/
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.db
+*.db-*
+*.log
+*.pem
+*.key
+*.pfx
+*.pid
+# Generated dependencies and build outputs
+.venv*/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage*
+htmlcov/
+dist/
+build/
+*.egg-info/
+.DS_Store
+.cache/
+.test-tmp/
+.tmp-*/
+
+# Deliberately invalid private-key scanner fixture
+!secmind/evaluation/tool-calibration/fixtures-v3/gitleaks-positive-private.pem
+/secmind/evaluation/tool-calibration/observations*.json
+/secmind/evaluation/tool-calibration/report*.json
+/secmind/evaluation/tool-calibration/history/
+/secmind/evaluation/*release-evidence.json
